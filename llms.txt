@@ -48,6 +48,12 @@
 - [ADHD in adults: everyday life and support (PL)](https://neuroinnowacje.pl/adhd-dorosli.html)
 - [Support after an ADHD or autism diagnosis (PL)](https://neuroinnowacje.pl/wsparcie-po-diagnozie.html)
 - [Neuro-affirming approach in practice (PL)](https://neuroinnowacje.pl/podejscie-neuroafirmatywne.html)
+- [Psychological consultations and psychoeducation with Daria Cerazy (PL)](https://neuroinnowacje.pl/konsultacje-psychologiczne.html)
+- [Autism in adults (PL)](https://neuroinnowacje.pl/autyzm-dorosli.html)
+- [AuDHD: ADHD and autism together (PL)](https://neuroinnowacje.pl/audhd.html)
+- [ADHD in women (PL)](https://neuroinnowacje.pl/adhd-u-kobiet.html)
+- [Autistic masking and burnout (PL)](https://neuroinnowacje.pl/maskowanie-i-wypalenie.html)
+- [Sensory overload (PL)](https://neuroinnowacje.pl/przeciazenie-sensoryczne.html)
 
 ## Neurodiversity-friendly place (for clients)
 - NCNI is a neurodiversity-friendly (neurodiversity-affirming) place for children, teenagers and adults with ADHD, autism (autism spectrum), AuDHD, twice-exceptionality (2e), dyscalculia, dyslexia, tics / Tourette syndrome and high sensitivity. NCNI treats these as different ways of functioning, not something to fix, and looks at strengths as well as difficulties.
@@ -66,6 +72,8 @@
 - [Dyscalculia: consultation, Number Lab, ADHD vs dyscalculia (PL)](https://ncni.pl/dyskalkulia.html)
 - [Neurodiversity: calm visit, our principles, areas of support (PL)](https://ncni.pl/neuroroznorodnosc.html#spokojna-wizyta)
 - [ADHD (PL)](https://ncni.pl/adhd.html)
+- [Executive functions: inhibition, working memory, cognitive flexibility; ADHD and autism, with scientific sources (PL)](https://ncni.pl/funkcje-wykonawcze.html)
+- [Conversation with HRV / EEG measurement: how it works, what it shows, report, FAQ (PL)](https://ncni.pl/rozmowa-z-pomiarem.html)
 - [Autism spectrum (PL)](https://ncni.pl/asd.html)
 - [Tics and Tourette syndrome (PL)](https://ncni.pl/tourette.html)
 - [Psychologist and psychotherapist Daria Cerazy (PL)](https://ncni.pl/psycholog.html)

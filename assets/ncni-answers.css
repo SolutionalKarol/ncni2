@@ -14,3 +14,4 @@
 .ncni-faq summary{cursor:pointer;font-weight:600;color:#0f172a}
 .ncni-faq details p{margin:10px 0 0;color:#334155;line-height:1.65}
 .ncni-updated{font-size:.85rem;color:#64748b;margin-top:10px}
+.ncni-table--text td:last-child{white-space:normal;font-weight:400}
