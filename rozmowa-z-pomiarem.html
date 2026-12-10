@@ -1,40 +1,30 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <!-- Default consent must be set before the CMP and Google tags. -->
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
 
-    <script type="text/javascript" data-cmp-ab="1" src="https://cdn.consentmanager.net/delivery/autoblocking/93e58d8b2275d.js" data-cmp-host="c.delivery.consentmanager.net" data-cmp-cdn="cdn.consentmanager.net" data-cmp-codesrc="16"></script>
     <meta charset="UTF-8">
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-56VR40VHHV"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-56VR40VHHV');
-    </script>
-
+    <script src="assets/ncni-consent.js?v=20261210" defer></script>
+    
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0">
     <title>Rozmowa z pomiarem HRV / EEG | NCNI Wrocław</title>
-    <meta name="description" content="Spotkanie z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG, omówieniem i raportem. Dobór indywidualnej ścieżki wsparcia w NCNI Wrocław.">
+    <meta name="description" content="Rozmowa z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG (do 60 min, 450 zł). Jak przebiega, co pokazuje pomiar, raport i źródła naukowe. NCNI Wrocław.">
     <link rel="canonical" href="https://ncni.pl/rozmowa-z-pomiarem.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pl_PL">
     <meta property="og:site_name" content="NCNI – Naukowe Centrum Neuroinnowacji">
     <meta property="og:title" content="Rozmowa z pomiarem HRV / EEG | NCNI Wrocław">
-    <meta property="og:description" content="Spotkanie z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG, omówieniem i raportem. Dobór indywidualnej ścieżki wsparcia w NCNI Wrocław.">
+    <meta property="og:description" content="Rozmowa z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG (do 60 min, 450 zł). Jak przebiega, co pokazuje pomiar, raport i źródła naukowe. NCNI Wrocław.">
     <meta property="og:url" content="https://ncni.pl/rozmowa-z-pomiarem.html">
     <meta property="og:image" content="https://ncni.pl/assets/rozmowa-preview.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rozmowa z pomiarem HRV / EEG | NCNI Wrocław">
-    <meta name="twitter:description" content="Spotkanie z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG, omówieniem i raportem. Dobór indywidualnej ścieżki wsparcia w NCNI Wrocław.">
+    <meta name="twitter:description" content="Rozmowa z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG (do 60 min, 450 zł). Jak przebiega, co pokazuje pomiar, raport i źródła naukowe. NCNI Wrocław.">
     <meta name="twitter:image" content="https://ncni.pl/assets/rozmowa-preview.webp">
     <link rel="icon" href="assets/icon-192.png" type="image/png">
 
     <!-- Fonty i Ikony -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css?v=20261210">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
 
     <style>
         :root {
@@ -192,19 +182,110 @@
         @media (max-width: 480px) { .ania-chat-window { width: 300px; right: -10px; height: 450px; } }
     </style>
 <link rel="stylesheet" href="assets/ncni-measurement.css">
+<link rel="stylesheet" href="assets/ncni-answers.css?v=20261210b">
     <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://ncni.pl/rozmowa-z-pomiarem.html#service",
+   "name": "Rozmowa z pomiarem (HRV / EEG)",
+   "serviceType": "Konsultacja psychologiczna wspierana pomiarem psychofizjologicznym",
+   "description": "Spotkanie z psychologiem lub prof. Kraszewskim (do 60 min) z pomiarem HRV, a w razie potrzeby EEG, omówieniem i raportem. Pomiar poglądowy i edukacyjny, nie diagnoza medyczna.",
+   "provider": {
+    "@id": "https://ncni.pl/#organization"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "Wrocław"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "450",
+    "priceCurrency": "PLN",
+    "url": "https://ncni.pl/rozmowa-z-pomiarem.html"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "name": "Rozmowa z pomiarem (HRV / EEG)",
-      "serviceType": "Konsultacja psychologiczna wspierana pomiarem psychofizjologicznym",
-      "description": "Rozmowa z psychologiem lub prof. Kraszewskim, zależnie od potrzeb, wspierana pomiarem HRV lub EEG, z raportem i omówieniem wyników.",
-      "provider": {"@type": "MedicalClinic", "name": "NCNI - Naukowe Centrum Neuroinnowacji", "url": "https://ncni.pl",
-        "address": {"@type": "PostalAddress", "streetAddress": "ul. Stefana Żeromskiego 60/5a", "addressLocality": "Wrocław", "postalCode": "50-312", "addressCountry": "PL"}},
-      "areaServed": "Wrocław",
-      "offers": {"@type": "Offer", "price": "450", "priceCurrency": "PLN", "url": "https://ncni.pl/rozmowa-z-pomiarem.html"}
+     "@type": "Question",
+     "name": "Czy pomiar HRV lub EEG to diagnoza?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nie. Pomiar pokazuje wybrane reakcje organizmu w czasie spotkania. Pomaga w rozmowie i w doborze ćwiczeń, ale nie służy do rozpoznawania chorób ani zaburzeń. Diagnoza psychologiczna to osobna usługa, a badania medyczne wykonuje lekarz."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czym jest HRV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "HRV (heart rate variability) to zmienność odstępów między kolejnymi uderzeniami serca. Zależy m.in. od oddechu, pozycji ciała, snu, wysiłku i stresu. W NCNI mierzymy ją pasem piersiowym i obserwujemy, jak zmienia się podczas rozmowy, odpoczynku i ćwiczeń oddechowych."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy pomiar boli albo wymaga przygotowania?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pomiar jest nieinwazyjny i bezbolesny. Wystarczy wygodne ubranie. Warto wspomnieć o przyjmowanych lekach, kofeinie i nieprzespanej nocy, bo mogą wpływać na wynik."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kto prowadzi spotkanie?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Psycholog NCNI albo prof. Sebastian Kraszewski, zależnie od celu spotkania. Ustalamy to przed wizytą."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Co dostaję po spotkaniu?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Raport z wykonanych pomiarów z omówieniem i wskazówkami do dalszej pracy, np. ćwiczeniami oddechowymi do domu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Czy trening HRV albo biofeedback na pewno mi pomoże?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tego nie obiecujemy. Badania nad treningiem oddechu z HRV są obiecujące, ale efekty różnią się między osobami. Pomiar pozwala sprawdzić, jak reaguje właśnie Twój organizm, i na tej podstawie zdecydować, czy taki trening ma dla Ciebie sens."
+     }
     }
-    </script>
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "NCNI",
+     "item": "https://ncni.pl/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Oferta",
+     "item": "https://ncni.pl/oferta.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Rozmowa z pomiarem",
+     "item": "https://ncni.pl/rozmowa-z-pomiarem.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style id="ncni-mobile-nav-style">.mobile-bottom-nav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,.97);border-top:1px solid #dce7e5;padding-bottom:env(safe-area-inset-bottom);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -5px 24px #0f766e0b}.mobile-bottom-nav-inner{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));height:68px;max-width:600px;margin:auto}.mobile-bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:48px;color:#53676d;text-decoration:none;font-size:10px;white-space:nowrap}.mobile-bottom-nav svg{padding:4px;box-sizing:content-box;border-radius:10px;background:#e7f5f1;color:#0f766e}.mobile-bottom-nav a:nth-child(4) svg{background:#eeecfc;color:#6958a7}.mobile-bottom-nav a:nth-child(5) svg{background:#fff3df;color:#a56b17}.mobile-bottom-nav a.active{color:#0f766e;font-weight:700}.mobile-bottom-nav a.active svg{background:#0f766e;color:white}.mobile-bottom-nav a:focus-visible{outline:2px solid #0f766e;outline-offset:-2px}@media(max-width:900px){.mobile-bottom-nav{display:block}body{padding-bottom:calc(84px + env(safe-area-inset-bottom))!important}}</style><script type="application/ld+json" id="ncni-page-metadata">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://ncni.pl/rozmowa-z-pomiarem.html#webpage", "url": "https://ncni.pl/rozmowa-z-pomiarem.html", "name": "Rozmowa z pomiarem HRV / EEG | NCNI Wrocław", "description": "Spotkanie z psychologiem lub prof. Kraszewskim z pomiarem HRV lub EEG, omówieniem i raportem. Dobór indywidualnej ścieżki wsparcia w NCNI Wrocław.", "inLanguage": "pl-PL", "isPartOf": {"@id": "https://ncni.pl/#website"}}</script><style>@media(max-width:900px){header .nav-links{display:none!important}.nav-wrapper{min-width:0}}.container,.innovation-content,.pr-service{min-width:0}</style><link rel="stylesheet" href="assets/ncni-compat.css?v=20261102">
 <script src="assets/ncni-runtime.js?v=20261030-analytics" defer></script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}@media(max-width:900px){.mobile-toggle{display:none}.mobile-menu{position:static;display:block;transform:none;visibility:visible;pointer-events:auto;max-height:none}}</style></noscript>
@@ -229,7 +310,7 @@
                 <a href="kursy.html" class="nav-item cursor-trigger">Kursy</a>
                 <a href="cennik.html" class="nav-item cursor-trigger">Cennik</a>
                 <a href="research.html" class="nav-item" hreflang="en" lang="en" title="Research Center for Neuroinnovation (English)">EN</a>
-                <a href="index.html#rezerwacja" class="nav-item nav-cta cursor-trigger">Umów wizytę</a>
+                <a href="/#rezerwacja" class="nav-item nav-cta cursor-trigger">Umów wizytę</a>
             </nav>
         </div>
     </header>
@@ -243,7 +324,46 @@
 <p>Chcemy pomóc Ci lepiej rozpoznawać własne reakcje i sprawdzać, jak odpowiadasz na proponowane ćwiczenia. Dla psychologa jest to dodatkowa informacja wspierająca pracę terapeutyczną. Może pomóc dostosować tempo sesji oraz dobrać trening oddechowy, ćwiczenia uważności, odpowiednie projekcje VR lub inne formy wsparcia.</p>
 <p>Technologia uzupełnia rozmowę, obserwację i ocenę specjalisty. Dobór metod wynika z Twoich potrzeb, celu spotkania oraz wskazań do ich zastosowania.</p>
 <p>Po sesji otrzymujesz raport z wykonanych pomiarów wraz z omówieniem wyników i wskazówkami dotyczącymi dalszej pracy.</p>
-<a class="measurement-book" href="index.html#rezerwacja">Umów rozmowę z pomiarem</a>
+<a class="measurement-book" href="/#rezerwacja">Umów rozmowę z pomiarem</a>
+</section>
+
+<section class="ncni-answer" aria-labelledby="rzp-skrot" style="margin-top:40px">
+<h2 id="rzp-skrot">W skrócie</h2>
+<p><strong>Rozmowa z pomiarem to spotkanie z psychologiem lub prof. Kraszewskim (do 60 min, 450 zł), podczas którego mierzymy zmienność rytmu serca (HRV), a w razie potrzeby także aktywność elektryczną mózgu (EEG).</strong> Pomiar uzupełnia rozmowę: pokazuje, jak organizm reaguje na odpoczynek, stres i ćwiczenia oddechowe. Po spotkaniu dostajesz raport z omówieniem. Pomiar ma charakter poglądowy i edukacyjny, nie jest badaniem medycznym ani diagnozą.</p>
+<div class="ncni-table-wrap"><table class="ncni-table ncni-table--text">
+<thead><tr><th>Pomiar</th><th>Co pokazuje</th><th>Jak go używamy</th></tr></thead>
+<tbody>
+<tr><td>HRV (zmienność rytmu serca)</td><td>Zmiany odstępów między uderzeniami serca, związane z pracą autonomicznego układu nerwowego i oddechem</td><td>Obserwacja reakcji podczas rozmowy, odpoczynku i ćwiczeń oddechowych; dobór tempa oddechu</td></tr>
+<tr><td>EEG (aktywność mózgu)</td><td>Zapis aktywności elektrycznej mózgu z powierzchni skóry głowy</td><td>Obserwacja zmian podczas zadań wymagających skupienia i relaksu; przygotowanie do biofeedbacku</td></tr>
+</tbody></table></div>
+<p class="ncni-updated">Aktualizacja: grudzień 2026 · Naukowe Centrum Neuroinnowacji sp. z o.o., ul. Żeromskiego 60/5A, Wrocław</p>
+</section>
+
+<section class="ncni-answer" aria-labelledby="rzp-kroki">
+<h2 id="rzp-kroki">Jak przebiega spotkanie</h2>
+<ol style="padding-left:20px;line-height:1.7;color:#334155">
+<li><strong>Rozmowa wstępna.</strong> Ustalamy, z czym przychodzisz i co chcesz lepiej zrozumieć.</li>
+<li><strong>Założenie czujników.</strong> Pas piersiowy do HRV, a w wariancie z EEG także czujniki na głowie. Bez bólu i bez igieł.</li>
+<li><strong>Pomiar spoczynkowy.</strong> Kilka minut spokojnego siedzenia, żeby zobaczyć Twój punkt wyjścia.</li>
+<li><strong>Rozmowa i ćwiczenia.</strong> Obserwujemy reakcje podczas rozmowy, krótkiego zadania i ćwiczenia oddechowego.</li>
+<li><strong>Omówienie i raport.</strong> Pokazujemy wykresy, tłumaczymy je prostym językiem i proponujemy dalsze kroki.</li>
+</ol>
+<p>Pomiar może pomóc w pracy nad stresem, napięciem, snem czy skupieniem, także u osób z ADHD lub w spektrum autyzmu. Więcej o tym, jak pracujemy z uwagą i planowaniem, przeczytasz na stronie <a href="funkcje-wykonawcze.html">funkcje wykonawcze</a> i <a href="adhd.html">ADHD</a>.</p>
+</section>
+
+<section class="ncni-faq" aria-labelledby="rzp-faq">
+<h2 id="rzp-faq">Najczęstsze pytania</h2>
+<details><summary>Czy pomiar HRV lub EEG to diagnoza?</summary><p>Nie. Pomiar pokazuje wybrane reakcje organizmu w czasie spotkania. Pomaga w rozmowie i w doborze ćwiczeń, ale nie służy do rozpoznawania chorób ani zaburzeń. Diagnoza psychologiczna to osobna usługa, a badania medyczne wykonuje lekarz.</p></details><details><summary>Czym jest HRV?</summary><p>HRV (heart rate variability) to zmienność odstępów między kolejnymi uderzeniami serca. Zależy m.in. od oddechu, pozycji ciała, snu, wysiłku i stresu. W NCNI mierzymy ją pasem piersiowym i obserwujemy, jak zmienia się podczas rozmowy, odpoczynku i ćwiczeń oddechowych.</p></details><details><summary>Czy pomiar boli albo wymaga przygotowania?</summary><p>Pomiar jest nieinwazyjny i bezbolesny. Wystarczy wygodne ubranie. Warto wspomnieć o przyjmowanych lekach, kofeinie i nieprzespanej nocy, bo mogą wpływać na wynik.</p></details><details><summary>Kto prowadzi spotkanie?</summary><p>Psycholog NCNI albo prof. Sebastian Kraszewski, zależnie od celu spotkania. Ustalamy to przed wizytą.</p></details><details><summary>Co dostaję po spotkaniu?</summary><p>Raport z wykonanych pomiarów z omówieniem i wskazówkami do dalszej pracy, np. ćwiczeniami oddechowymi do domu.</p></details><details><summary>Czy trening HRV albo biofeedback na pewno mi pomoże?</summary><p>Tego nie obiecujemy. Badania nad treningiem oddechu z HRV są obiecujące, ale efekty różnią się między osobami. Pomiar pozwala sprawdzić, jak reaguje właśnie Twój organizm, i na tej podstawie zdecydować, czy taki trening ma dla Ciebie sens.</p></details>
+</section>
+
+<section class="ncni-answer" aria-labelledby="rzp-zrodla">
+<h2 id="rzp-zrodla">Źródła naukowe</h2>
+<ol style="padding-left:20px;font-size:.92rem;line-height:1.6;color:#475569">
+<li>Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology (1996). Heart rate variability: standards of measurement, physiological interpretation and clinical use. <em>Circulation</em>, 93(5), 1043–1065.</li>
+<li>Shaffer, F., Ginsberg, J. P. (2017). An overview of heart rate variability metrics and norms. <em>Frontiers in Public Health</em>, 5, 258.</li>
+<li>Laborde, S., Mosley, E., Thayer, J. F. (2017). Heart rate variability and cardiac vagal tone in psychophysiological research. <em>Frontiers in Psychology</em>, 8, 213.</li>
+<li>Lehrer, P. M., Gevirtz, R. (2014). Heart rate variability biofeedback: how and why does it work? <em>Frontiers in Psychology</em>, 5, 756.</li>
+</ol>
 </section>
 <p style="margin-top:24px;"><a href="oferta.html" style="color:inherit;text-decoration:underline;">Zobacz pełną ofertę NCNI</a> · <a href="cennik.html" style="color:inherit;text-decoration:underline;">Cennik</a> · <a href="psycholog.html" style="color:inherit;text-decoration:underline;">Psycholog Daria Cerazy</a></p>
     </main>
@@ -266,5 +386,5 @@
         function initParticles(){ if(window.ncniBackground) window.ncniBackground(); } document.addEventListener("DOMContentLoaded",initParticles);
 
     </script>
-<nav class="mobile-bottom-nav" aria-label="Nawigacja mobilna"><div class="mobile-bottom-nav-inner"><a href="index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 9v12h14V9M9 21v-8h6v8"/></svg><span>Start</span></a><a href="oferta.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Oferta</span></a><a href="technologie.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M7 11h3M14 11h3M8 18v3M16 18v3"/></svg><span>Technologie</span></a><a href="ncni_partnerstwo.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l4-4 4 2 4-2 4 4-3 9-5 3-5-3zM8 12l4-3 5 5M7 15l5 4"/></svg><span>Partnerzy</span></a><a href="kursy.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 8v8"/></svg><span>Kursy</span></a><a href="index.html#rezerwacja"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg><span>Wizyta</span></a></div></nav></body>
+<nav class="mobile-bottom-nav" aria-label="Nawigacja mobilna"><div class="mobile-bottom-nav-inner"><a href="/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 9v12h14V9M9 21v-8h6v8"/></svg><span>Start</span></a><a href="oferta.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Oferta</span></a><a href="technologie.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M7 11h3M14 11h3M8 18v3M16 18v3"/></svg><span>Technologie</span></a><a href="ncni_partnerstwo.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l4-4 4 2 4-2 4 4-3 9-5 3-5-3zM8 12l4-3 5 5M7 15l5 4"/></svg><span>Partnerzy</span></a><a href="kursy.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5zM6 11v6c4 3 8 3 12 0v-6M22 8v8"/></svg><span>Kursy</span></a><a href="/#rezerwacja"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg><span>Wizyta</span></a></div></nav></body>
 </html>

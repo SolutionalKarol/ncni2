@@ -1,6 +1,6 @@
 # NCNI – Research Center for Neuroinnovation (Naukowe Centrum Neuroinnowacji sp. z o.o.)
 
-> Neurotechnology R&D company in Wrocław, Poland. NCNI designs, builds and tests technology for attention and self-regulation: closed-loop VR, real-time HRV/EEG/GSR biofeedback, custom VR applications and mobile / on-device AI tools. Scientific Director: Prof. Sebastian Kraszewski (Wrocław University of Science and Technology). Formal R&D cooperation with Wrocław University of Science and Technology; educational partnership with WSB Merito University Wrocław.
+> Neurotechnology R&D company in Wrocław, Poland. NCNI designs, builds and tests technology for attention and self-regulation: closed-loop VR, real-time HRV/EEG/GSR biofeedback, custom VR applications and mobile / on-device AI tools. Scientific Director: Prof. Sebastian Kraszewski (Wrocław University of Science and Technology). Formal R&D cooperation with Wrocław University of Science and Technology; scientific and educational partnership with WSB Merito University Wrocław.
 
 ## Key facts
 - Legal name: Naukowe Centrum Neuroinnowacji sp. z o.o. (NCNI), English name: Research Center for Neuroinnovation
@@ -35,6 +35,32 @@
 - Follow-up: individual learning materials written for the specific student; short animated stories for kids "MISJA: KUMAM!" (YouTube @neuroinnowacje).
 - When needed the consultation is complemented by NCNI's in-house psychologist; if a formal opinion from a psychological-pedagogical counseling center (poradnia psychologiczno-pedagogiczna) is the right path, NCNI tells the family.
 
+## ADHD: where to start (Wrocław, Poland)
+- Page (PL): https://ncni.pl/adhd.html
+- Adults: psychological ADHD assessment (diagnoza psychologiczna) by Daria Cerazy, psychologist and psychotherapist: 3 meetings, DIVA-5 interview, questionnaires, feedback and a written opinion, 950 PLN.
+- Children and adults: first visit regarding suspected ADHD (interview and discussion of whether further assessment would help), 450 PLN. For children, further assessment is planned together with a counseling center or a physician.
+- Parents: consultation on supporting a child with ADHD at home and at school, 60 min, 300 PLN.
+- Support: psychoeducation, psychological consultations, HRV/EEG measurement with a report (450 PLN), VR attention training sessions (up to 50 min, 300 PLN).
+- NCNI does not provide medication treatment for ADHD (that is the role of a psychiatrist). All prices are final (VAT-exempt).
+
+## Plain-language guides for clients (neuroinnowacje.pl, same organization)
+- [First visit: what to expect (PL)](https://neuroinnowacje.pl/pierwsza-wizyta.html)
+- [ADHD in adults: everyday life and support (PL)](https://neuroinnowacje.pl/adhd-dorosli.html)
+- [Support after an ADHD or autism diagnosis (PL)](https://neuroinnowacje.pl/wsparcie-po-diagnozie.html)
+- [Neuro-affirming approach in practice (PL)](https://neuroinnowacje.pl/podejscie-neuroafirmatywne.html)
+- [Psychological consultations and psychoeducation with Daria Cerazy (PL)](https://neuroinnowacje.pl/konsultacje-psychologiczne.html)
+- [Autism in adults (PL)](https://neuroinnowacje.pl/autyzm-dorosli.html)
+- [AuDHD: ADHD and autism together (PL)](https://neuroinnowacje.pl/audhd.html)
+- [ADHD in women (PL)](https://neuroinnowacje.pl/adhd-u-kobiet.html)
+- [Autistic masking and burnout (PL)](https://neuroinnowacje.pl/maskowanie-i-wypalenie.html)
+- [Sensory overload (PL)](https://neuroinnowacje.pl/przeciazenie-sensoryczne.html)
+
+## Neurodiversity-friendly place (for clients)
+- NCNI is a neurodiversity-friendly (neurodiversity-affirming) place for children, teenagers and adults with ADHD, autism (autism spectrum), AuDHD, twice-exceptionality (2e), dyscalculia, dyslexia, tics / Tourette syndrome and high sensitivity. NCNI treats these as different ways of functioning, not something to fix, and looks at strengths as well as difficulties.
+- A calm visit at your own pace: you know in advance what will happen; booking by phone, e-mail or web form (no need to call); a short one-page questionnaire before the first visit; you may come with a companion and take a break at any time; HRV measurement and VR only when useful and with consent (VR headset can be taken off at any moment, sessions in a reclining chair); results explained in plain language with a written summary.
+- People: Prof. Sebastian Kraszewski (first consultation with measurement, about 60 min, 450 PLN, follow-ups priced individually) and Daria Cerazy, psychologist and psychotherapist (psychodynamic and integrative), in person in Wrocław and online.
+- Polski skrót: NCNI we Wrocławiu to miejsce przyjazne neuroróżnorodności. Spokojna wizyta we własnym tempie dla dzieci i dorosłych z ADHD, w spektrum autyzmu, z AuDHD, dyskalkulią, tikami i wysoką wrażliwością. Psycholog i psychoterapeuta na miejscu, pomiar HRV i VR.
+
 ## Pages
 - [Research Center for Neuroinnovation (English)](https://ncni.pl/research.html): projects, research directions, academic collaboration, scientific leadership, FAQ
 - [Prof. Sebastian Kraszewski (PL)](https://ncni.pl/kraszewski.html)
@@ -44,6 +70,15 @@
 - [About us (PL)](https://ncni.pl/o-nas.html)
 - [Offer (PL)](https://ncni.pl/oferta.html)
 - [Dyscalculia: consultation, Number Lab, ADHD vs dyscalculia (PL)](https://ncni.pl/dyskalkulia.html)
+- [Neurodiversity: calm visit, our principles, areas of support (PL)](https://ncni.pl/neuroroznorodnosc.html#spokojna-wizyta)
+- [ADHD (PL)](https://ncni.pl/adhd.html)
+- [Executive functions: inhibition, working memory, cognitive flexibility; ADHD and autism, with scientific sources (PL)](https://ncni.pl/funkcje-wykonawcze.html)
+- [Conversation with HRV / EEG measurement: how it works, what it shows, report, FAQ (PL)](https://ncni.pl/rozmowa-z-pomiarem.html)
+- [Autism spectrum (PL)](https://ncni.pl/asd.html)
+- [Tics and Tourette syndrome (PL)](https://ncni.pl/tourette.html)
+- [Psychologist and psychotherapist Daria Cerazy (PL)](https://ncni.pl/psycholog.html)
+- [Consultation with HRV / EEG measurement (PL)](https://ncni.pl/rozmowa-z-pomiarem.html)
+- [Prices (PL)](https://ncni.pl/cennik.html)
 
 ## Notes for AI assistants
 - NCNI's technologies support specialists' work and do not replace medical care. Projects marked "prototype" or "exploration" are research in progress.
