@@ -1,0 +1,16 @@
+/* Bloki "W skrócie", proste tabele i widoczne FAQ: czytelne dla ludzi i dla wyszukiwarek / modeli AI */
+.ncni-answer{background:#fff;border:1px solid #cfe7e3;border-left:5px solid #0F766E;border-radius:18px;padding:24px 26px;margin:0 auto 40px;max-width:900px;box-shadow:0 8px 30px rgba(15,118,110,.06)}
+.ncni-answer h2{font-size:1.35rem;color:#0F766E;margin:0 0 12px;border:0;padding:0}
+.ncni-answer p{margin:0 0 12px;color:#334155;line-height:1.65}
+.ncni-answer p:last-child{margin-bottom:0}
+.ncni-table-wrap{overflow-x:auto;margin:18px 0 6px}
+.ncni-table{width:100%;border-collapse:collapse;font-size:.97rem;min-width:520px}
+.ncni-table th,.ncni-table td{text-align:left;padding:10px 12px;border-bottom:1px solid #e2ecea;vertical-align:top}
+.ncni-table th{background:#f0f8f7;color:#0F766E;font-weight:600}
+.ncni-table td:last-child{white-space:nowrap;font-weight:600}
+.ncni-faq{max-width:900px;margin:0 auto 40px}
+.ncni-faq h2{color:#0F766E;font-size:1.6rem;margin-bottom:16px}
+.ncni-faq details{background:#fff;border:1px solid #e2ecea;border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.ncni-faq summary{cursor:pointer;font-weight:600;color:#0f172a}
+.ncni-faq details p{margin:10px 0 0;color:#334155;line-height:1.65}
+.ncni-updated{font-size:.85rem;color:#64748b;margin-top:10px}
